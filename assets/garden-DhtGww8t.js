@@ -1,1 +1,0 @@
-export{t as Garden,n as NAMES,r as plants}from"./garden-DCgY7UnF.js";

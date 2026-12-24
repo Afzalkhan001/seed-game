@@ -1,1 +1,0 @@
-export{t as makeDuels}from"./foes-wNx4BTRU.js";

@@ -33,3 +33,5 @@ Files, as they are called under https://opengameart.org/sites/default/files/
 CODE
 Three.js (https://threejs.org), MIT License, Copyright 2010-2026 three.js authors.
 Draco decoder (https://github.com/google/draco), Apache License 2.0, Copyright Google.
+Meshoptimizer (https://github.com/zeux/meshoptimizer), MIT License, Copyright Arseny Kapoulkine.
+The enlarging of the picture follows FidelityFX Super Resolution 1.0 (https://gpuopen.com/fidelityfx-superresolution/), MIT License, Copyright 2021 Advanced Micro Devices, Inc.
