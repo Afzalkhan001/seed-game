@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-P3Pd_6ND.js";var t=e({PLAN:()=>n}),n={start:{x:0,z:84,yaw:Math.PI},path:[[0,88,0,14],[0,40,0,14],[0,6,0,12],[0,-10,0,10],[0,-34,0,10],[0,-56,0,10],[0,-76,0,8]],chair:{x:4,z:0,y:0},mini:{x:0,z:-26,r:11,y:0},boss:{x:0,z:-58,r:15,y:0},gate:{x:0,z:-44},door:{x:0,z:-78,y:0,r:4.2}};export{t as n,n as t};

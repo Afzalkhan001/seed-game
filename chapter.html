@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-chapter>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SEED</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23dcccb0'/><rect x='5' y='9' width='22' height='14' rx='6' fill='%23191614'/><rect x='9' y='12' width='4' height='8' rx='2' fill='%23ffa21a'/><rect x='19' y='12' width='4' height='8' rx='2' fill='%23ffa21a'/></svg>" />
+    <script type="module" crossorigin src="./assets/chapter-BY0pbafW.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three.core--k7u_byN.js">
+    <link rel="modulepreload" crossorigin href="./assets/land-C-12IVIG.js">
+    <link rel="modulepreload" crossorigin href="./assets/look-CB5YCeau.js">
+    <link rel="modulepreload" crossorigin href="./assets/options-BCrWdrSu.js">
+    <link rel="modulepreload" crossorigin href="./assets/foliage-cRLpFpc3.js">
+    <link rel="modulepreload" crossorigin href="./assets/rig-Brqhzv30.js">
+    <link rel="modulepreload" crossorigin href="./assets/fight-BBlNZ1Ni.js">
+    <link rel="modulepreload" crossorigin href="./assets/save-C7cmIkyp.js">
+    <link rel="modulepreload" crossorigin href="./assets/hero-BO8A-zPi.js">
+    <link rel="modulepreload" crossorigin href="./assets/pad-glyphs-BP36pnxO.js">
+    <link rel="modulepreload" crossorigin href="./assets/checkpoints-DY39fSnA.js">
+    <link rel="modulepreload" crossorigin href="./assets/see-BVBf2Q1o.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+    <link rel="modulepreload" crossorigin href="./assets/foe-hsDXxKYm.js">
+    <link rel="stylesheet" crossorigin href="./assets/checkpoints-DovTanIU.css">
+  </head>
+  <body>
+    <canvas id="game" tabindex="0" aria-label="SEED, a game about a small robot"></canvas>
+    <div id="hurt" class="layer"></div>
+    <div id="hud">
+      <div id="life" role="img" aria-label="Health"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+      <div class="row">
+        <div id="spark" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div id="sap" aria-hidden="true">
+          <svg viewBox="0 0 20 22"><path d="M10 22c-.6-4 .2-7 1.800-9.500C6 14 1.500 11.500 1 5.500 6 4.500 10 6 11.300 9.600 11.600 5.500 14.500 1.500 19.500.5c.6 6-2.300 10.700-7 12-1.300 2.500-1.700 5.700-1.300 9.500z"/></svg>
+          <svg viewBox="0 0 20 22"><path d="M10 22c-.6-4 .2-7 1.800-9.500C6 14 1.500 11.500 1 5.500 6 4.500 10 6 11.300 9.600 11.600 5.500 14.500 1.500 19.500.5c.6 6-2.300 10.700-7 12-1.300 2.500-1.700 5.700-1.300 9.500z"/></svg>
+          <svg viewBox="0 0 20 22"><path d="M10 22c-.6-4 .2-7 1.800-9.500C6 14 1.500 11.500 1 5.500 6 4.500 10 6 11.300 9.600 11.600 5.500 14.500 1.500 19.500.5c.6 6-2.300 10.700-7 12-1.300 2.500-1.700 5.700-1.300 9.500z"/></svg>
+        </div>
+      </div>
+    </div>
+    <div id="foe"><span></span><div><b class="late"></b><b class="now"></b><u style="left: 65%"></u><u style="left: 30%"></u></div></div>
+    <div id="dark" class="layer"></div>
+    <div id="name"><strong></strong><span></span></div>
+    <div id="line" role="status"></div>
+    <div id="hint"></div>
+    <div id="fps" hidden></div>
+    <div id="title" class="layer">
+      <p id="part"></p>
+      <h1 id="place" class="place"></h1>
+      <div class="go"><div id="loading" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">Walking on</div><button id="start" disabled>Go on</button><button id="options" class="quiet">Controls and options</button><button id="menu" class="quiet">Back to the start</button></div>
+      <div class="legend pad-only"><span data-pad="{dpad} Move"></span><span data-pad="{choose} Choose"></span></div>
+    </div>
+    <div id="help" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+      <section>
+        <h2 id="helpTitle">Controls and options</h2>
+        <ul>
+          <li><span data-pad="{move}"><kbd>W A S D</kbd></span> Move</li>
+          <li><span data-pad="{look}"><kbd>Mouse</kbd></span> Look</li>
+          <li><span data-pad="{dodge} tap"><kbd>Shift</kbd> tap</span> Dodge</li>
+          <li><span data-pad="{b} hold or {sprint} press"><kbd>Shift</kbd> hold</span> Run</li>
+          <li><span data-pad="{jump}"><kbd>Space</kbd></span> Jump</li>
+          <li><span data-pad="{aim} press"><kbd>R</kbd> or wheel click</span> Lock on</li>
+          <li><span data-pad="{punch} x5"><kbd>Left click</kbd> x5</span> Five blows, each one bigger</li>
+      <li><span data-pad="{run}, {punch}">Run, <kbd>Left click</kbd></span> Rushing blow</li>
+      <li><span data-pad="{jump}, {punch}"><kbd>Space</kbd> <kbd>Left click</kbd></span> Come down fist first</li>
+      <li><span data-pad="{grip} tap"><kbd>E</kbd> tap</span> Just before a blow lands: turn it away</li>
+      <li><span data-pad="{punch}"><kbd>Left click</kbd></span> After a perfect dodge or a turned blow: strike back</li>
+      <li><span data-pad="{smash}"><kbd>Right click</kbd></span> Next to a fallen enemy: finish it</li>
+          <li><span data-pad="{y} or {rt}"><kbd>Right click</kbd></span> Smash, or hold to charge it</li>
+          <li><span data-pad="{grip} or {lt} hold"><kbd>E</kbd> hold</span> Iron Grip: catch what is thrown</li>
+          <li><span data-pad="{heal}"><kbd>Q</kbd></span> Heal, standing still</li>
+          <li><span data-pad="{dash}"><kbd>F</kbd></span> Lightning dash</li>
+          <li data-power="thread" hidden><span data-pad="{thread}"><kbd>C</kbd></span> The Thread: pull yourself across</li>
+          <li data-power="tide" hidden><span data-pad="{grip} hold"><kbd>E</kbd> hold</span> The Tide: a shield of water</li>
+          <li data-power="call" hidden><span data-pad="{call}"><kbd>X</kbd></span> The Call: clap, and hear what answers</li>
+          <li data-power="heart" hidden><span data-pad="{y} hold"><kbd>Right click</kbd> hold</span> The Heart: a full smash heals a little</li>
+          <li><span data-pad="{calm}"><kbd>L</kbd></span> Fewer flashes, on or off</li>
+          <li><span data-pad="{help}"><kbd>H</kbd> <kbd>Esc</kbd></span> Pause, and this list</li>
+          <li class="keys-only"><span><kbd>M</kbd> <kbd>G</kbd> <kbd>`</kbd></span> Sound, graphics, frame counter</li>
+        </ul>
+        <div class="choices">
+          <b>Playing</b>
+          <label><input type="checkbox" data-option="gentle" /> Gentle mode</label>
+          <label><input type="checkbox" data-option="calm" /> Fewer flashes</label>
+          <label><input type="checkbox" data-option="still" /> No camera shake</label>
+        </div>
+        <div class="choices">
+          <b>Controller</b>
+          <label><input type="checkbox" data-option="rumble" /> Vibration</label>
+          <label><input type="checkbox" data-option="invert" /> Invert up and down</label>
+          <label>Look speed <input type="range" min="1" max="10" step="1" data-option="look" /></label>
+        </div>
+        <div class="choices"><b>Picture</b><button type="button" class="quiet small" data-picture aria-label="How finely the picture is drawn">Automatic</button><span class="keys-only">Press <kbd>F11</kbd> for full screen.</span></div>
+        <div class="choices"><b>Sound</b><label><input type="checkbox" data-option="voices" /> Spoken voices</label></div>
+        <small>Gentle mode halves the damage and gives more time to dodge and catch.<span class="keys-only"> To play with an Xbox controller, plug it in and press any button. <a href="./CREDITS.txt" target="_blank" rel="noopener">Credits</a></span></small>
+        <div class="foot"><button id="resume">Keep going</button><div class="legend pad-only"><span data-pad="{dpad} Move"></span><span data-pad="{choose} Choose"></span><span data-pad="{b} Back"></span></div></div>
+      </section>
+    </div>
+    <div id="note" role="status"></div>
+    <div id="error"></div>
+  </body>
+</html>

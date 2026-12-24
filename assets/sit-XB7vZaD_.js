@@ -1,0 +1,1 @@
+export{t as Seat}from"./sit-Ck14tnYw.js";
