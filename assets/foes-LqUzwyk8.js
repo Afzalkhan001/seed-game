@@ -1,0 +1,1 @@
+export{t as makeDuels}from"./foes-D9b_i-1r.js";

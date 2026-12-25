@@ -5,22 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SEED</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23dcccb0'/><rect x='5' y='9' width='22' height='14' rx='6' fill='%23191614'/><rect x='9' y='12' width='4' height='8' rx='2' fill='%23ffa21a'/><rect x='19' y='12' width='4' height='8' rx='2' fill='%23ffa21a'/></svg>" />
-    <script type="module" crossorigin src="./assets/chapter-g1DmS2ui.js"></script>
+    <script type="module" crossorigin src="./assets/chapter-D38tBC80.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three.core-8Bqj4qjv.js">
-    <link rel="modulepreload" crossorigin href="./assets/land-CwHh9wzd.js">
-    <link rel="modulepreload" crossorigin href="./assets/look-BwdJwxiZ.js">
-    <link rel="modulepreload" crossorigin href="./assets/options-BCrWdrSu.js">
-    <link rel="modulepreload" crossorigin href="./assets/foliage-BIJKsTqo.js">
-    <link rel="modulepreload" crossorigin href="./assets/rig-BEk3r9sF.js">
-    <link rel="modulepreload" crossorigin href="./assets/fight-wJABOdtu.js">
-    <link rel="modulepreload" crossorigin href="./assets/save-yrWYgJO3.js">
-    <link rel="modulepreload" crossorigin href="./assets/hero-DIXfSt_D.js">
-    <link rel="modulepreload" crossorigin href="./assets/pad-glyphs-BP36pnxO.js">
-    <link rel="modulepreload" crossorigin href="./assets/thrift-DEVSs7z2.js">
+    <link rel="modulepreload" crossorigin href="./assets/land-D_rjCWdI.js">
+    <link rel="modulepreload" crossorigin href="./assets/look-DTSly4GC.js">
+    <link rel="modulepreload" crossorigin href="./assets/options-BCYiYy10.js">
+    <link rel="modulepreload" crossorigin href="./assets/foliage-VEiTTpJj.js">
+    <link rel="modulepreload" crossorigin href="./assets/rig-BvNPW6e_.js">
+    <link rel="modulepreload" crossorigin href="./assets/fight-144nA6l-.js">
+    <link rel="modulepreload" crossorigin href="./assets/save-BZ0LJ73t.js">
+    <link rel="modulepreload" crossorigin href="./assets/hero-BBpHskJ5.js">
+    <link rel="modulepreload" crossorigin href="./assets/pad-glyphs-fhj_iqqL.js">
+    <link rel="modulepreload" crossorigin href="./assets/guide-BygmHOL6.js">
     <link rel="modulepreload" crossorigin href="./assets/see-DVJ7SuUN.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-BSuG1pLR.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-BKi4xTCC.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-BNA0yj3P.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-DEVL40tV.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-BntNAAyL.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-    <link rel="modulepreload" crossorigin href="./assets/foe-CFM3CMZ8.js">
-    <link rel="stylesheet" crossorigin href="./assets/thrift-9-iEUH6V.css">
+    <link rel="modulepreload" crossorigin href="./assets/foe-IRzEOrPh.js">
+    <link rel="stylesheet" crossorigin href="./assets/guide-C9GooM1-.css">
   </head>
   <body>
     <canvas id="game" tabindex="0" aria-label="SEED, a game about a small robot"></canvas>
@@ -72,7 +78,8 @@
           <li data-power="tide" hidden><span data-pad="{grip} hold"><kbd>E</kbd> hold</span> The Tide: a shield of water</li>
           <li data-power="call" hidden><span data-pad="{call}"><kbd>X</kbd></span> The Call: clap, and hear what answers</li>
           <li data-power="heart" hidden><span data-pad="{y} hold"><kbd>Right click</kbd> hold</span> The Heart: a full smash heals a little</li>
-          <li><span data-pad="{calm}"><kbd>L</kbd></span> Fewer flashes, on or off</li>
+          <li><span data-pad="{guide}"><kbd>T</kbd></span> Show the way</li>
+<li><span data-pad="{calm}"><kbd>L</kbd></span> Fewer flashes, on or off</li>
           <li><span data-pad="{help}"><kbd>H</kbd> <kbd>Esc</kbd></span> Pause, and this list</li>
           <li class="keys-only"><span><kbd>M</kbd> <kbd>G</kbd> <kbd>`</kbd></span> Sound, graphics, frame counter</li>
         </ul>
@@ -81,6 +88,7 @@
           <label><input type="checkbox" data-option="gentle" /> Gentle mode</label>
           <label><input type="checkbox" data-option="calm" /> Fewer flashes</label>
           <label><input type="checkbox" data-option="still" /> No camera shake</label>
+<label><input type="checkbox" data-option="guide" /> Guiding lights</label>
         </div>
         <div class="choices">
           <b>Controller</b>

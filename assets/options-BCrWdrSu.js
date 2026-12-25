@@ -1,1 +1,0 @@
-var e=`seed-options`,t={gentle:!1,calm:!1,still:!1,rumble:!0,invert:!1,look:5,picture:`auto`,voices:!0,...(()=>{try{return JSON.parse(localStorage.getItem(e))??{}}catch{return{}}})()},n=[],r=e=>{n.push(e),e(t)};function i(r,i){t[r]=i;try{localStorage.setItem(e,JSON.stringify(t))}catch{}for(let e of n)e(t)}export{t as n,i as r,r as t};

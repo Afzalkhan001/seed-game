@@ -1,1 +1,0 @@
-export{t as makeDuels}from"./foes-CYrTMDuy.js";
