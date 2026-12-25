@@ -3,12 +3,16 @@ A game by Afzal Khan. Story, art and code made together with Claude.
 Free to play, not for sale.
 
 VOICES
-Recorded in advance on this laptop with Kokoro-82M, a free voice model (Apache License 2.0), through kokoro-onnx.
+Recorded in advance on this laptop with Chatterbox, a free voice model (MIT License, Copyright 2025 Resemble AI).
+https://github.com/resemble-ai/chatterbox
+The sound of each character comes from Kokoro-82M, another free voice model (Apache License 2.0), through kokoro-onnx.
 https://github.com/thewh1teagle/kokoro-onnx
 The voices are computer voices. No real person was recorded.
 
 MUSIC
-The music of the six bosses was made by Afzal Khan with Suno (https://suno.com). Not for sale.
+Artist: Skullcandy
+The main theme, the opening, the mystery music, the music of the six bosses, the waking and the ending song were made by Afzal Khan with Suno (https://suno.com). Not for sale.
+"The Final Five Notes" (the trailer song): Skullcandy. Not for sale.
 All other music is written and played in code (src/music.js, src/sounds/score_*.js).
 
 SOUND EFFECTS
