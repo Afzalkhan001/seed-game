@@ -1,0 +1,1 @@
+export{t as makeDuels}from"./foes-DnxA_NP3.js";
